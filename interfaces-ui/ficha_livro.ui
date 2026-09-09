@@ -1,0 +1,301 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>841</width>
+    <height>771</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget{
+	margin:0.5em;
+	background-color:#1e2b62}
+
+QLineEdit{
+	height:2em;
+	font-size:15px;
+	padding: 0 1em;
+	background-color:#9ea3c0;
+	color:red;
+	border: 3px solid white;
+	border-radius:8px;
+	placeholder-text-color:white;
+} QLineEdit:focus{
+	border: 3px solid #458e71;
+}
+
+QComboBox{
+	height:2em;
+	font-size:15px;
+	padding: 0 1em;
+	background-color:#9ea3c0;
+	color:red;
+	border: 3px solid white;
+	border-radius:8px;
+	placeholder-text-color:white;
+} QComboBox:focus{
+	border: 3px solid #458e71;
+} QComboBox::drop-down {
+    width: 2.2em;
+    background-color: #3d5989;
+    border-left: 1px solid white;
+    border-radius: 0 5px 5px 0;
+    margin: 1px;
+}QComboBox::drop-down:hover {
+    background-color: #458e71;
+}QComboBox::drop-down:pressed {
+    background-color: #356b55;
+}QComboBox QAbstractItemView {
+    background-color: #9ea3c0;
+    color: white;
+}
+
+QCheckBox{
+	height:2em;
+	font-size:15px;
+	padding: 0 1em;
+	background-color:#9ea3c0;
+	color:white;
+	border: 3px solid white;
+	border-radius:8px;
+} QCheckBox:focus{
+	border: 3px solid #458e71;
+} QCheckBox:checked{
+	color:red;
+}
+
+QTextEdit{
+	font-size:15px;
+	background-color:#9ea3c0;
+	color:red;
+	border: 3px solid white;
+	border-radius:8px;
+	placeholder-text-color:white;
+} QTextEdit:focus{
+	border: 3px solid #458e71;
+}
+
+QPushButton{
+	height:2em;
+	font-size:15px;
+	background-color:#9ea3c0;
+	color:white;
+	border: 3px solid white;
+	border-radius:16px;
+} QPushButton:hover, 
+QPushButton:focus{
+	background-color:#3d5989;
+	color:red;
+	border: 3px solid #458e71;
+}
+QToolButton{
+	background-color:#9ea3c0;
+	color:red;
+	border: 1px solid black;
+	border-radius:16px;
+} QToolButton:hover{
+	background-color:#3d5989;
+	border: 1px solid #458e71;
+}
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout_2">
+    <item row="0" column="0">
+     <layout class="QVBoxLayout" name="layoutData">
+      <property name="spacing">
+       <number>0</number>
+      </property>
+      <item>
+       <widget class="QLineEdit" name="edtLineTitulo">
+        <property name="text">
+         <string/>
+        </property>
+        <property name="placeholderText">
+         <string>Titulo original</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="edtLinePtBr">
+        <property name="text">
+         <string/>
+        </property>
+        <property name="placeholderText">
+         <string>Titulo Traduzido</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <layout class="QHBoxLayout" name="layoutDatEdt">
+        <property name="spacing">
+         <number>0</number>
+        </property>
+        <item>
+         <widget class="QLineEdit" name="edtLineData">
+          <property name="placeholderText">
+           <string>Data</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="edtLineEditora">
+          <property name="placeholderText">
+           <string>Editora</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QComboBox" name="cBoxIdioma">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>0</height>
+           </size>
+          </property>
+          <property name="editable">
+           <bool>true</bool>
+          </property>
+          <property name="currentText">
+           <string/>
+          </property>
+          <property name="placeholderText">
+           <string notr="true">Idioma</string>
+          </property>
+          <property name="duplicatesEnabled">
+           <bool>false</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QCheckBox" name="chkObtido">
+          <property name="text">
+           <string>Obtido?</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <layout class="QGridLayout" name="gridLayout">
+        <item row="0" column="1">
+         <widget class="QLineEdit" name="edtLineAutor">
+          <property name="placeholderText">
+           <string>Autor</string>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="3">
+         <widget class="QLineEdit" name="edtLineTema">
+          <property name="placeholderText">
+           <string>Tema</string>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="2">
+         <widget class="QLineEdit" name="edtLineCategoria">
+          <property name="placeholderText">
+           <string>Categoria</string>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="1">
+         <widget class="QWidget" name="wdtAutores" native="true">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>60</height>
+           </size>
+          </property>
+          <layout class="QGridLayout" name="layAutores"/>
+         </widget>
+        </item>
+        <item row="1" column="2">
+         <widget class="QWidget" name="wdtCategorias" native="true">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>60</height>
+           </size>
+          </property>
+          <layout class="QGridLayout" name="layCategorias"/>
+         </widget>
+        </item>
+        <item row="1" column="3">
+         <widget class="QWidget" name="wdtTemas" native="true">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>60</height>
+           </size>
+          </property>
+          <layout class="QGridLayout" name="layTemas"/>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QTextEdit" name="txtEditSobre">
+        <property name="enabled">
+         <bool>true</bool>
+        </property>
+        <property name="maximumSize">
+         <size>
+          <width>16777215</width>
+          <height>16777215</height>
+         </size>
+        </property>
+        <property name="tabChangesFocus">
+         <bool>true</bool>
+        </property>
+        <property name="placeholderText">
+         <string>Sobre</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item row="1" column="0">
+     <layout class="QHBoxLayout" name="layoutButtons">
+      <property name="spacing">
+       <number>0</number>
+      </property>
+      <property name="topMargin">
+       <number>10</number>
+      </property>
+      <item>
+       <widget class="QPushButton" name="btnVoltar">
+        <property name="text">
+         <string>Voltar</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QCheckBox" name="chkMassa">
+        <property name="text">
+         <string>Fichamento em Massa</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="btnConfirmar">
+        <property name="text">
+         <string>Confirmar</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

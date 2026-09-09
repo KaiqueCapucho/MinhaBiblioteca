@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>lstForm</class>
+ <widget class="QWidget" name="lstForm">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>498</width>
+    <height>326</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">#form{
+background-color:#d9585d;
+border: 3px solid white;
+border-radius:16px;
+}
+
+QLabel{
+background-color: transparent;
+border: none;
+}
+
+</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QWidget" name="form" native="true">
+     <property name="styleSheet">
+      <string notr="true"/>
+     </property>
+     <layout class="QVBoxLayout" name="verticalLayout_2">
+      <item>
+       <widget class="QLabel" name="title">
+        <property name="minimumSize">
+         <size>
+          <width>100</width>
+          <height>20</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font-weight:bold;
+margin-left: 10px;
+font-size:18px;</string>
+        </property>
+        <property name="text">
+         <string>Titulo</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="ptbr">
+        <property name="styleSheet">
+         <string notr="true">margin-left: 8px;
+font-size:14px;</string>
+        </property>
+        <property name="text">
+         <string>Pt-Br</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="autores">
+        <property name="minimumSize">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">margin-left: 8px;
+font-size:14px;</string>
+        </property>
+        <property name="text">
+         <string>Autores</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="categorias">
+        <property name="minimumSize">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">margin-left: 8px;
+font-size:14px;</string>
+        </property>
+        <property name="text">
+         <string>Categorias</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

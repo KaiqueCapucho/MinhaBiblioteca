@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>731</width>
+    <height>516</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget{
+	margin:0.5em;
+	background-color:#1e2b62
+}
+
+QLineEdit{
+	height:2em;
+	font-size:15px;
+	padding: 0 1em;
+	background-color:#9ea3c0;
+	color:red;
+	border: 3px solid white;
+	border-radius:8px;
+	placeholder-text-color:white;
+} QLineEdit:focus{
+	border: 3px solid #458e71;
+}
+QTextEdit{
+	font-size:15px;
+	background-color:#9ea3c0;
+	color:red;
+	border: 3px solid white;
+	border-radius:8px;
+	placeholder-text-color:white;
+} QTextEdit:focus{
+	border: 3px solid #458e71;
+}
+
+QPushButton{
+	height:2em;
+	font-size:15px;
+	background-color:#9ea3c0;
+	color:white;
+	border: 3px solid white;
+	border-radius:16px;
+} QPushButton:hover, 
+QPushButton:focus{
+	background-color:#3d5989;
+	color:red;
+	border: 3px solid #458e71;
+}
+
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout_2">
+    <item row="0" column="0">
+     <layout class="QGridLayout" name="gridLayout">
+      <item row="1" column="0">
+       <layout class="QHBoxLayout" name="horizontalLayout">
+        <item>
+         <widget class="QLineEdit" name="edtVida">
+          <property name="placeholderText">
+           <string>Nascimento</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="edtMorte">
+          <property name="placeholderText">
+           <string>Morte</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLineEdit" name="edtNacio">
+          <property name="text">
+           <string/>
+          </property>
+          <property name="placeholderText">
+           <string>Nacionalidade</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+      <item row="0" column="0">
+       <widget class="QLineEdit" name="edtNome">
+        <property name="placeholderText">
+         <string>Nome</string>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QTextEdit" name="edtSobre">
+        <property name="tabChangesFocus">
+         <bool>true</bool>
+        </property>
+        <property name="placeholderText">
+         <string>Sobre...</string>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0">
+       <layout class="QHBoxLayout" name="horizontalLayout_3">
+        <item>
+         <widget class="QPushButton" name="btnVoltar">
+          <property name="text">
+           <string>Voltar</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btnAtualizar">
+          <property name="text">
+           <string>Atualizar</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <tabstops>
+  <tabstop>edtNome</tabstop>
+  <tabstop>edtVida</tabstop>
+  <tabstop>edtMorte</tabstop>
+  <tabstop>edtNacio</tabstop>
+  <tabstop>edtSobre</tabstop>
+  <tabstop>btnVoltar</tabstop>
+  <tabstop>btnAtualizar</tabstop>
+ </tabstops>
+ <resources/>
+ <connections/>
+</ui>
